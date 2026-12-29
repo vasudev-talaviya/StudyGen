@@ -1,0 +1,9 @@
+langchain
+langchain-community
+pypdf
+pymupdf
+fastembed
+langchain-groq
+langchain-chroma
+sentence-transformers
+langchain-huggingface
